@@ -1,0 +1,41 @@
+文本属性
+1.文本颜色
+color 属性用于定义文本的颜色。
+
+2.文本对齐
+text-align 属性用于设置元素内文本内容的水平对齐方式。
+div {
+ text-align: center;
+}
+
+3.装饰文本
+text-decoration 属性规定添加到文本的修饰。可以给文本添加下划线、删除线、上划线等。
+div {
+ text-decoration：underline；
+}
+
+div {
+ text-decoration：none；/*没有装饰线*/
+}
+重点记住如何添加下划线 ? 如何删除下划线 ? 其余了解即可.
+
+4.文本缩进
+text-indent 属性用来指定文本的第一行的缩进，通常是将段落的首行缩进。
+div {
+ text-indent: 10px;
+}
+
+p {
+ text-indent: 2em;
+}
+em 是一个相对单位，就是当前元素（font-size) 1 个文字的大小, 如果当前元素没有设置大小，则会按照父元
+素的 1 个文字大小。
+
+5.文本行间距
+line-height 属性用于设置行间的距离（行高）。可以控制文字行与行之间的距离.
+p {
+ line-height: 26px;
+}
+
+
+

@@ -1,0 +1,53 @@
+1.看透网页布局的本质  
+（1）先准备好相关的网页元素，网页元素基本都是盒子Box 
+（2）利用CSS设置好盒子样式，然后摆放到相应的位置 
+（3）往盒子里面放内容 CSS盒子模型本质上是一个盒子，封装周围的HTML元素，它包括：边框、外边框、内边框、和实际内容 边框（border） 
+border可以设置元素的边框。边框有三部分组成：边框宽度（粗细） 边框样式 边框颜色 
+语法： border: border-width||border-style||border-color 边框的复合写法 border: 1px pink soild;
+没有顺序 边框分开写法： border-top: 1px soild red;
+只设定上边框，其余同理 border-bottom: 2px soild red;
+只设定下边框 表格的细线边框 border-collapse: collapse;
+
+边框会影响盒子实际大小 
+1.测量盒子大小的时候，不量边框 
+2.如果测量的时候包含了边框，则需要width/height减去边框 
+
+内边距
+padding-left padding-top 
+
+内边距复合属性 
+padding: 5px;一个值，代表上下左右都有5像素内边距 
+padding: 5px 10px;两个值，代表上下内边距 是5像素，左右内边距是10像素
+padding: 5px 10px 20px;三个值，代表上内边距5像素 左右内边距10像素 下边距20像素 
+padding: 5px 10px 20px 30px;四个值，上是5 右是10 下20 左30 
+padding会影响盒子实际大小 如果盒子已经有了宽度和高度，此时再指定内边框，会撑大盒子
+
+padding不会撑开盒子的情况
+如果盒子本身没有指定width/height属性，则此时padding不会撑开盒子大小
+
+外边距
+控制盒子与盒子之间的距离
+margin
+margin-left
+margin-right
+margin-top
+margin-bottom
+margin简写的方式与padding一样
+
+外边距可以让块级盒子水平居中，但是必须满足两个条件
+1.盒子必须指定了宽度
+2.盒子左右的外边距都设置为auto
+
+有相邻的外边距相遇，取两个值中的较大者
+
+对于两个嵌套关系（父子关系）的块元素，父元素有上外边距同时子元素也有上外边距，此时父元素会塌陷较大的外边距值
+解决方案
+1.为父元素定义边框
+2.为父元素定义内边距
+3.为父元素添加overflow:hidden
+
+清除内外边距
+* {
+    padding: 0;
+    margin: 0;
+}

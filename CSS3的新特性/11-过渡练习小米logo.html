@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            position: relative;
+            width: 50px;
+            height: 50px;
+            background-color: rgb(254, 110, 20);
+            overflow: hidden;
+            margin: 100px auto;
+            border-radius: 12px;
+        }
+
+        .son {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100px;
+            height: 100%;
+            /* background-color: skyblue; */
+            transition: left 1s;
+
+        }
+
+        .son img {
+            float: left;
+            width: 50px;
+            height: 50px;
+        }
+
+
+        .box:hover .son {
+            position: absolute;
+            top: 0;
+            left: -50px;
+        }
+
+        /* .son img {
+            display: inline-block;
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="son">
+
+            <img src="mi-logo.png" alt="">
+            <img src="mi-home.png" alt="">
+        </div>
+
+    </div>
+
+</body>
+
+</html>

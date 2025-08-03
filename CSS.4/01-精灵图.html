@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1 {
+            width: 60px;
+            height: 60px;
+            margin: 100px auto;
+            background-image: url(sprites.png);
+            background-position: -182px 0;
+        }
+
+        .box2 {
+            width: 27px;
+            height: 25px;
+            margin: 200px auto;
+            background-image: url(sprites.png);
+            background-position: -155px -106px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 精灵技术的作用：为了有效的减少服务器接受和发射请求的次数，提高页面的加载速度 -->
+    <!-- 精灵图的使用核心 -->
+    <!-- 1.精灵技术主要针对于背景图片使用，就是吧多个小北街图片整合到一张大图片中。 -->
+    <!-- 2.这个大图片也称为sprites 精灵图或者雪碧图 -->
+    <!-- 3.移动背景图片，此时可以使用background-position。 -->
+    <!-- 4.移动的距离就是这个目标图片的x和y坐标。注意网页中的坐标有所不同。 -->
+    <!-- 5.一位一般情况下都是往上往左移动，所以数值是负数。 -->
+    <!-- 6.使用精灵图的时候需要精确测量，每个小背景图片的大小和位置。 -->
+    <div class="box1"></div>
+    <div class="box2"></div>
+</body>
+
+</html>

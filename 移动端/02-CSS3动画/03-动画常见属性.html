@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    @keyframes move {
+      0% {
+        transform: translate(0, 0);
+      }
+
+      100% {
+        transform: translate(1000px, 0);
+      }
+    }
+
+    div {
+      width: 100px;
+      height: 100px;
+      background-color: pink;
+      animation-name: move;
+      animation-duration: 3s;
+      /* 运动曲线 */
+      animation-timing-function: ease;
+      /* 何时开始 */
+      animation-delay: 2s;
+      /* 播放次数 */
+      animation-iteration-count: infinite;
+      /* 默认1次，infinite循环播放 */
+
+      /* 是否反方向播放 */
+      animation-direction: alternate;
+      /* 是否保持在结束位置 */
+      animation-fill-mode: forwards;
+      /* 默认回到起始backwards */
+    }
+
+    div:hover {
+      /* 鼠标经过div让这个div停止动画，鼠标离开就继续动画 */
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+
+<body>
+  <div></div>
+</body>
+
+</html>

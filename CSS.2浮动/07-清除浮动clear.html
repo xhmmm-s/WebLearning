@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 500px;
+            border: 1px solid blue;
+        }
+
+        .damao {
+            float: left;
+            width: 200px;
+            height: 200px;
+            background-color: purple;
+        }
+
+        .ermao {
+            float: left;
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+        }
+
+        /* .sanmao {
+            width: 200px;
+            height: 200px;
+            background-color: gray;
+        } */
+
+        .clear {
+            clear: both;
+            /* 清除浮动 */
+        }
+
+        .bbb {
+            height: 20px;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="damao"></div>
+        <div class="ermao"></div>
+        <div class="ermao"></div>
+        <div class="ermao"></div>
+        <!-- <div class="sanmao"></div> -->
+        <div class="clear"></div>
+        <!-- 这个新增的盒子要求必须是块级元素不能是行内元素 -->
+    </div>
+    <div class="bbb"></div>
+
+</body>
+
+</html>

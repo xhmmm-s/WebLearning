@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dj {
+            position: fixed;
+            top: 20px;
+            left: 30px;
+
+        }
+
+        .w {
+            width: 1200px;
+            height: 1000px;
+            background-color: blue;
+            margin: 0 auto;
+        }
+
+        .fixed {
+            position: fixed;
+            left: 50%;
+            margin-left: 600px;
+            width: 30px;
+            height: 30px;
+            background-color: palegoldenrod;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 固定定位是元素固定于浏览器可视区的位置。 -->
+    <!-- 选择器{position: fixed;} -->
+    <!-- 1.以浏览器的'可视窗口'为参照点移动元素 -->
+    <!-- 跟父元素没有关系 -->
+    <!-- 不随滚动条滚动 -->
+    <!-- 固定定位是脱标的，可以看作是一种特殊的绝对定位 -->
+    <div class="dj">
+        <img src="pvp.png" alt="">
+    </div>
+    <!-- 固定定位小技巧：固定在版心右侧位置 -->
+    <!-- 小算法：1.让固定定位的盒子left:50%，走到浏览器可视区（也可以看做版心）的一半位置 -->
+    <!-- 2.让固定定位的盒子margin-left:版心宽度的一半距离。 -->
+    <div class="fixed"></div>
+    <div class="w"></div>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 如果多个盒子都设置了浮动，则他们会按照属性值一行内显示并且顶端对齐排列 -->
+    <!-- 任何元素都可以浮动，不管原先是什么模式的元素。添加浮动之后具有行内块元素相似的特性。 -->
+    <!-- 如果块级元素没有设置宽度，默认宽度和父级一样宽，但是添加浮动后，它的大小根据内容来决定 -->
+    <!-- 浮动的盒子中间是没有缝隙的，是紧挨在一起的 -->
+    <!-- 行内元素同理 -->
+    <style>
+        .box {
+            width: 1200px;
+            height: 460px;
+            background-color: pink;
+            margin: 0 auto;
+        }
+
+        .left {
+            float: left;
+            width: 230px;
+            height: 460px;
+            background-color: purple;
+        }
+
+        .right {
+            float: left;
+            width: 970px;
+            height: 460px;
+            background-color: skyblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="left">zuoce</div>
+        <div class="right">youce</div>
+    </div>
+</body>
+
+</html>
